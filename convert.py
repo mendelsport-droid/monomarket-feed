@@ -26,6 +26,8 @@ CFG = {
     "warranty_type": "manufacturer",
     "min_year": 2025,                 # товары старше (по полю «Год») в monoмаркет не отдаём
     "exclude_codes": ["700285659428"],
+    "exclude_brands": ["LIB TECH"],   # ці бренди на monoмаркет не віддаємо (будуть «немає в наявності»)
+    "exclude_all_promo": True,        # усі товари зі знижкою не віддаємо
     "exclude_promo_brands": ["ROSSIGNOL"],
     "min_price": 2000,                # дешевше — у monoмаркет не віддаємо (дрібниці)
     "allowed_categories": [           # тільки ці категорії йдуть у monoмаркет
@@ -207,8 +209,10 @@ def main():
             continue
         if code in cfg["exclude_codes"] or st["barcode"] in cfg["exclude_codes"]:
             continue
-        if old > price and (st["brand"] or txt(it, "vendor")).upper() in [b.upper() for b in cfg["exclude_promo_brands"]]:
+        if (st["brand"] or txt(it, "vendor")).upper() in [b.upper() for b in cfg["exclude_brands"]]:
             continue
+        if old > price and (cfg.get("exclude_all_promo") or (st["brand"] or txt(it, "vendor")).upper() in [b.upper() for b in cfg["exclude_promo_brands"]]):
+            continue                          # акційні (стара ціна > ціни) у monoмаркет не віддаємо
         y = re.search(r"\d{4}", st["year"] or "")
         if y and int(y.group()) < cfg["min_year"]:
             continue
@@ -251,7 +255,7 @@ def main():
               f"   <brand>{escape(st['brand'])}</brand>",
               "   <availability>Є в наявності</availability>",
               f"   <weight>{kg}</weight>", f"   <height>{h}</height>", f"   <width>{w}</width>", f"   <length>{l}</length>",
-              f"   <description><![CDATA[{clean_desc(st['desc'])}]]></description>",
+              f"   <description><![CDATA[{clean_desc(st['desc'] or txt(it, 'description'))}]]></description>",
               "   <image_link>" + "".join(f"<picture>{escape(p)}</picture>" for p in st["photos"][:10]) + "</image_link>",
               "   <tags>" + "".join(f'<param name="{escape(k, {chr(34): "&quot;"})}">{escape(str(v))}</param>' for k, v in params if v) + "</tags>",
               "  </offer>"]
@@ -292,6 +296,33 @@ def main():
     prices = [prices[i] for i in keep]
     if dropped:
         print(f"дубли по штрихкоду (не отдаём старший год): {dropped}")
+
+    # Товари, які раніше були у фіді, а тепер зникли (продані, зняті з Hotline, акція, виключений бренд) —
+    # не прибираємо мовчки, а віддаємо з «немає в наявності», щоб monoмаркет зняв їх з продажу.
+    GONE = ROOT / "data" / "gone.json"
+    gone = json.loads(GONE.read_text(encoding="utf-8")) if GONE.exists() else {}
+    prev_offers, prev_prices = {}, {}
+    if (OUT / "products.xml").exists():
+        for blk in re.findall(r"  <offer>.*?</offer>", (OUT / "products.xml").read_text(encoding="utf-8"), flags=re.S):
+            m = re.search(r"<code>(.*?)</code>", blk)
+            if m:
+                prev_offers[html.unescape(m.group(1))] = blk
+    if (OUT / "prices.json").exists():
+        prev_prices = {x["code"]: x for x in json.loads((OUT / "prices.json").read_text(encoding="utf-8"))["data"]}
+    current = {x["code"] for x in prices}
+    for c, pr in prev_prices.items():
+        if c not in current and c in prev_offers and pr.get("availability"):
+            gone[c] = {"offer": prev_offers[c], "price": pr}
+    for c in list(gone):
+        if c in current:
+            del gone[c]                       # знову в наявності — йде звичайним шляхом
+    for c, g in gone.items():
+        offers.append(g["offer"].replace("<availability>Є в наявності</availability>", "<availability>Немає в наявності</availability>"))
+        prices.append(dict(g["price"], availability=False, stock=0,
+                           warehouses=[dict(w, stock=0) for w in g["price"].get("warehouses", [])]))
+    GONE.write_text(json.dumps(gone, ensure_ascii=False, indent=0), encoding="utf-8")
+    if gone:
+        print(f"немає в наявності (зникли з фіду): {len(gone)}")
 
     OUT.mkdir(exist_ok=True)
     (OUT / "products.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<Market>\n <offers>\n' + "\n".join(offers)
