@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T02:30:55Z",
- "total": 1493,
+ "updatedAt": "2026-12-13T02:30:55Z",
+ "total": 1494,
  "data": [
   {
    "code": "9009519775844",
@@ -21694,6 +21694,24 @@
   },
   {
    "code": "9009521868084",
+   "price": 15999,
+   "old_price": null,
+   "availability": true,
+   "stock": 1,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 1
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "9009521868091",
    "price": 15999,
    "old_price": null,
    "availability": true,
