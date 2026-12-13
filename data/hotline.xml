@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <price>
- <date>2026-12-12 04:22</date>
+ <date>2026-12-13 04:27</date>
  <firmName>ProExtreem</firmName>
  <categories>
   <category>
@@ -43789,9 +43789,40 @@ Rossignol — французький бренд, заснований у 1907 р
 · Технологія DialFLAD: можливість задати хайбеку інший кут нахилу.
 · Верхні стрепи Hammockstrap 2.0: легкі.
 · Нижні стрепи Supergrip Capstrap™ 2.0: формовані, з чіпким покриттям.
-· Баклі Smooth Glide: класичні зубці з надійним зчепленням і м'яким ходом.]]></description>
+· Баклі Smooth Glide: класичні зубці з надійним зчепленням і м'яким ходом.
+]]></description>
    <url>https://proextreem.com.ua/ua/krepleniya-burton-105551-cartel-est-2021-l-black-9009521868084/</url>
    <image>https://proextreem.com.ua/content/images/47/51041710934011_+517d18e894.jpg</image>
+   <priceRUAH>15999</priceRUAH>
+   <stock>В наличии</stock>
+   <condition>0</condition>
+   <guarantee type="">12</guarantee>
+  </item>
+  <item>
+   <id>47297</id>
+   <categoryId>12181</categoryId>
+   <code>9009521868091</code>
+   <group_id>106</group_id>
+   <vendor>Burton</vendor>
+   <name><![CDATA[Кріплення BURTON ( 105551 ) CARTEL EST 2027]]></name>
+   <description><![CDATA[Чоловічі кріплення для сноуборду.
+
+· Жорсткість: середня.
+· Призначення: All-mountain.
+· Сумісність: сноуборди Burton з технологією кріплень The Channel.
+· База: двокомпонентна конструкція зі скловолокна Short-glass і нейлону.
+· Технологія EST®: з платформи під підошвою прибрані практично всі зайві елементи, монтажні зони винесені за межі контуру підошви, а простір, що залишився, заповнений амортизирующим спіненим матеріалом для захисту ніг райдера; кріплення такої системи менше за звичайні впливають на природну гнучкість дошки.
+· Амортизація Autocant SensoryBED: знімна вставка зі спіненого матеріалу EVA з гелем В3, що повторює форму підошви черевика.
+· Однокомпонентний єдиний хайбек.
+· Технологія Canted Living Hinge: хайбек з можливістю обертання, повторює анатомічні особливості правої і лівої ніг.
+· Технологія Zero Forward Lean: хайбек з можливістю нульового фронтального нахилу.
+· Технологія DialFLAD: можливість задати хайбеку інший кут нахилу.
+· Верхні стрепи Hammockstrap 2.0: легкі.
+· Нижні стрепи Supergrip Capstrap™ 2.0: формовані, з чіпким покриттям.
+· Баклі Smooth Glide: класичні зубці з надійним зчепленням і м'яким ходом.
+]]></description>
+   <url>https://proextreem.com.ua/ua/krepleniya-burton-105551-cartel-est-2021-m-black-9009521868091/</url>
+   <image>https://proextreem.com.ua/content/images/48/96698060208511_+6781f82c85.png</image>
    <priceRUAH>15999</priceRUAH>
    <stock>В наличии</stock>
    <condition>0</condition>
