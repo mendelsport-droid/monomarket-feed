@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T02:30:58Z",
+ "updatedAt": "2026-12-20T03:31:08Z",
  "total": 1498,
  "data": [
   {
@@ -12351,24 +12351,6 @@
    "manufacture": null
   },
   {
-   "code": "641956837304",
-   "price": 6416,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
    "code": "641956837298",
    "price": 6416,
    "old_price": null,
@@ -16761,24 +16743,6 @@
    "manufacture": null
   },
   {
-   "code": "8056153999533",
-   "price": 4999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
    "code": "8056153999526",
    "price": 4999,
    "old_price": null,
@@ -16942,24 +16906,6 @@
   },
   {
    "code": "FOS900586 302",
-   "price": 7800,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
-   "code": "8056153999304",
    "price": 7800,
    "old_price": null,
    "availability": true,
@@ -17158,24 +17104,6 @@
   },
   {
    "code": "8056153499569",
-   "price": 26999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
-   "code": "8056153499552",
    "price": 26999,
    "old_price": null,
    "availability": true,
@@ -17967,44 +17895,8 @@
    "manufacture": null
   },
   {
-   "code": "0OO7050 70502000",
-   "price": 10999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
    "code": "0OO7050 70509700",
    "price": 8999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
-   "code": "0OO7070 70705701",
-   "price": 5999,
    "old_price": null,
    "availability": true,
    "stock": 1,
@@ -18327,43 +18219,7 @@
    "manufacture": null
   },
   {
-   "code": "0OO7138 71381700",
-   "price": 17999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
    "code": "0OO7138 71381900",
-   "price": 18999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
-   "code": "0OO7139 71391500",
    "price": 18999,
    "old_price": null,
    "availability": true,
@@ -18507,24 +18363,6 @@
    "manufacture": null
   },
   {
-   "code": "0OO7105 71050300",
-   "price": 6999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
    "code": "0OO7105 71053600",
    "price": 6999,
    "old_price": null,
@@ -18562,24 +18400,6 @@
   },
   {
    "code": "0OO7145 71450900",
-   "price": 19500,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
-   "code": "0OO7147 71470400",
    "price": 19500,
    "old_price": null,
    "availability": true,
@@ -20921,24 +20741,6 @@
   {
    "code": "347208",
    "price": 10199,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
-   "code": "8054794494936",
-   "price": 15589,
    "old_price": null,
    "availability": true,
    "stock": 1,
@@ -26951,6 +26753,204 @@
   {
    "code": "9010884390709",
    "price": 16999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "641956837304",
+   "price": 6416,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "8056153999533",
+   "price": 4999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "8056153999304",
+   "price": 7800,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "8056153499552",
+   "price": 26999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "0OO7050 70502000",
+   "price": 10999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "0OO7070 70705701",
+   "price": 5999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "0OO7138 71381700",
+   "price": 17999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "0OO7139 71391500",
+   "price": 18999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "0OO7105 71050300",
+   "price": 6999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "0OO7147 71470400",
+   "price": 19500,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "8054794494936",
+   "price": 15589,
    "old_price": null,
    "availability": false,
    "stock": 0,
