@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T02:30:59Z",
- "total": 1623,
+ "updatedAt": "2026-12-27T03:31:02Z",
+ "total": 1624,
  "data": [
   {
    "code": "9009519775844",
@@ -364,7 +364,7 @@
   },
   {
    "code": "9009521870568",
-   "price": 25999,
+   "price": 27999,
    "old_price": null,
    "availability": true,
    "stock": 1,
@@ -2307,24 +2307,6 @@
    "manufacture": null
   },
   {
-   "code": "9010884192358",
-   "price": 17999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
    "code": "9009521049230",
    "price": 18999,
    "old_price": null,
@@ -2842,42 +2824,6 @@
    ],
    "warranty_type": "manufacturer",
    "warranty_period": 36,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
-   "code": "9010884189235",
-   "price": 25999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
-   "max_pay_in_parts": 7,
-   "days_to_dispatch": 3,
-   "manufacture": null
-  },
-  {
-   "code": "9010884189143",
-   "price": 25999,
-   "old_price": null,
-   "availability": true,
-   "stock": 1,
-   "warehouses": [
-    {
-     "id": "DNIPRO-MAIN",
-     "stock": 1
-    }
-   ],
-   "warranty_type": "manufacturer",
-   "warranty_period": 12,
    "max_pay_in_parts": 7,
    "days_to_dispatch": 3,
    "manufacture": null
@@ -3927,8 +3873,26 @@
    "manufacture": null
   },
   {
+   "code": "9009521870612",
+   "price": 29999,
+   "old_price": null,
+   "availability": true,
+   "stock": 1,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 1
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
    "code": "9009521870636",
-   "price": 24999,
+   "price": 29999,
    "old_price": null,
    "availability": true,
    "stock": 1,
@@ -3964,7 +3928,7 @@
   },
   {
    "code": "9009521870711",
-   "price": 24999,
+   "price": 29999,
    "old_price": null,
    "availability": true,
    "stock": 1,
@@ -3982,7 +3946,7 @@
   },
   {
    "code": "9009521870650",
-   "price": 26999,
+   "price": 29999,
    "old_price": null,
    "availability": true,
    "stock": 1,
@@ -4018,7 +3982,7 @@
   },
   {
    "code": "9009521870681",
-   "price": 26999,
+   "price": 29999,
    "old_price": null,
    "availability": true,
    "stock": 1,
@@ -4036,7 +4000,7 @@
   },
   {
    "code": "9009521870674",
-   "price": 26999,
+   "price": 29999,
    "old_price": null,
    "availability": true,
    "stock": 1,
@@ -29201,6 +29165,60 @@
   {
    "code": "8054794494936",
    "price": 15589,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "9010884192358",
+   "price": 17999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "9010884189235",
+   "price": 25999,
+   "old_price": null,
+   "availability": false,
+   "stock": 0,
+   "warehouses": [
+    {
+     "id": "DNIPRO-MAIN",
+     "stock": 0
+    }
+   ],
+   "warranty_type": "manufacturer",
+   "warranty_period": 12,
+   "max_pay_in_parts": 7,
+   "days_to_dispatch": 3,
+   "manufacture": null
+  },
+  {
+   "code": "9010884189143",
+   "price": 25999,
    "old_price": null,
    "availability": false,
    "stock": 0,
